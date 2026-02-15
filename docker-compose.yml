@@ -1,0 +1,48 @@
+services:
+  php74:
+    image: php:7.4-cli
+    container_name: php74_study
+    volumes:
+      - ./php74:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]
+
+  php80:
+    image: php:8.0-cli
+    container_name: php80_study
+    volumes:
+      - ./php80:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]
+
+  php81:
+    image: php:8.1-cli
+    container_name: php81_study
+    volumes:
+      - ./php81:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]
+
+  php82:
+    image: php:8.2-cli
+    container_name: php82_study
+    volumes:
+      - ./php82:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]
+
+  php83:
+    image: php:8.3-cli
+    container_name: php83_study
+    volumes:
+      - ./php83:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]
+
+  php84:
+    image: php:8.4-cli
+    container_name: php84_study
+    volumes:
+      - ./php84:/app
+    working_dir: /app
+    command: ["sleep", "infinity"]

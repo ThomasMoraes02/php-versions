@@ -1,0 +1,13 @@
+{
+    "name": "study/php84",
+    "description": "PHP 8.4 Study Examples",
+    "type": "project",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
